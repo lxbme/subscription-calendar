@@ -1,0 +1,9 @@
+# Local dependencies and test output
+node_modules/
+playwright-report/
+test-results/
+.DS_Store
+
+# Local development notes
+docs/
+*.md
